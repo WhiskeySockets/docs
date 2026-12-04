@@ -207,6 +207,22 @@ description: "Quedas de conexão, falhas de QR, entrega, sessão e erros de míd
     ```
   </Accordion>
 
+  <Accordion title="Envio de mídia trava ou nunca termina">
+    No Node.js, o Baileys desiste de um upload de mídia que passa 60 segundos sem nenhuma atividade de rede e tenta o próximo host de upload do WhatsApp, para que um host travado não segure o `sendMessage` aberto para sempre. Uploads grandes que continuam avançando não são afetados. Se todos os hosts falharem, o `sendMessage` rejeita com `Media upload failed on all hosts`.
+
+    Para mudar o limite, passe `mediaUploadTimeoutMs` ao enviar. Defina como `0` para desligar o timeout:
+
+    ```typescript
+    await sock.sendMessage(
+        jid,
+        { video: { url: './Media/ma_gif.mp4' } },
+        { mediaUploadTimeoutMs: 120_000 }
+    )
+    ```
+
+    Em outros runtimes, como Bun e Deno, `mediaUploadTimeoutMs` é o tempo total que o upload pode levar, e não tem valor padrão.
+  </Accordion>
+
 </AccordionGroup>
 
 ## Debug logging completo

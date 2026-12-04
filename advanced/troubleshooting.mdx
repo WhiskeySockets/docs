@@ -254,6 +254,22 @@ Most Baileys problems fall into a small set of categories: connection handling, 
     ```
   </Accordion>
 
+  <Accordion title="Sending media hangs or never finishes">
+    On Node.js, Baileys gives up on a media upload that goes 60 seconds without any network activity and tries the next WhatsApp upload host, so one stalled host cannot hold `sendMessage` open forever. Large uploads that keep progressing are not affected. If every host fails, `sendMessage` rejects with `Media upload failed on all hosts`.
+
+    To change the limit, pass `mediaUploadTimeoutMs` when you send. Set it to `0` to turn the timeout off:
+
+    ```typescript
+    await sock.sendMessage(
+        jid,
+        { video: { url: './Media/ma_gif.mp4' } },
+        { mediaUploadTimeoutMs: 120_000 }
+    )
+    ```
+
+    On other runtimes, such as Bun and Deno, `mediaUploadTimeoutMs` is the total time the upload may take, and it has no default.
+  </Accordion>
+
 </AccordionGroup>
 
 ## Enable full debug logging
