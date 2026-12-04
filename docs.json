@@ -35,6 +35,88 @@
       "href": "https://github.com/WhiskeySockets/Baileys"
     }
   },
+  "redirects": [
+    {
+      "source": "/docs/intro",
+      "destination": "/introduction"
+    },
+    {
+      "source": "/docs/faq",
+      "destination": "/faq"
+    },
+    {
+      "source": "/docs/migration/to-v7.0.0",
+      "destination": "/migration/v7"
+    },
+    {
+      "source": "/docs/category/socket",
+      "destination": "/introduction"
+    },
+    {
+      "source": "/docs/socket/configuration",
+      "destination": "/concepts/socket-config"
+    },
+    {
+      "source": "/docs/socket/connecting",
+      "destination": "/authentication/qr-code"
+    },
+    {
+      "source": "/docs/socket/history-sync",
+      "destination": "/advanced/history-sync"
+    },
+    {
+      "source": "/docs/socket/receiving-updates",
+      "destination": "/concepts/events"
+    },
+    {
+      "source": "/docs/socket/handling-messages",
+      "destination": "/concepts/events"
+    },
+    {
+      "source": "/docs/socket/sending-messages",
+      "destination": "/messaging/sending-messages"
+    },
+    {
+      "source": "/docs/socket/group-management",
+      "destination": "/features/groups"
+    },
+    {
+      "source": "/docs/socket/privacy",
+      "destination": "/features/privacy"
+    },
+    {
+      "source": "/docs/socket/appstate-updates",
+      "destination": "/messaging/chat-management"
+    },
+    {
+      "source": "/docs/socket/business-features",
+      "destination": "/messaging/chat-management"
+    },
+    {
+      "source": "/docs/socket/broadcast-lists",
+      "destination": "/features/broadcasts-stories"
+    },
+    {
+      "source": "/docs/api",
+      "destination": "/api-reference/overview"
+    },
+    {
+      "source": "/docs/api/namespaces/proto",
+      "destination": "/proto-reference/overview"
+    },
+    {
+      "source": "/docs/api/namespaces/proto/namespaces/:slug*",
+      "destination": "/proto-reference/:slug*"
+    },
+    {
+      "source": "/docs/api/namespaces/proto/:slug*",
+      "destination": "/proto-reference/:slug*"
+    },
+    {
+      "source": "/docs/api/:slug*",
+      "destination": "/api-reference/:slug*"
+    }
+  ],
   "navigation": {
     "languages": [
       {
