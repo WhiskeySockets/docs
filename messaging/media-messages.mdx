@@ -36,6 +36,8 @@ await sock.sendMessage(
 
 Set `ptv: true` to send the video as a video note (circle video).
 
+Baileys reads the duration, width, and height from MP4 and MOV files and sends them with the message, so the recipient sees the video's length and shape before it downloads. This needs no extra dependencies. To use your own values, pass `seconds`, or `width` and `height` together. Values you pass are always kept.
+
 ```typescript
 await sock.sendMessage(
     jid,
